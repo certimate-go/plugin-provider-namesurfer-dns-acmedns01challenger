@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "namesurfer-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "view",
+        "valueType": "text",
+        "labelKey": "plugin.namesurfer-dns.config.view"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.namesurfer-dns.config.httpTimeout"
+      },
+      {
+        "name": "insecureSkipVerify",
+        "valueType": "text",
+        "labelKey": "plugin.namesurfer-dns.config.insecureSkipVerify"
+      }
+    ]
+  }
+}

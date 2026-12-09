@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "namesurfer-dns",
+  "access_provider_type": "namesurfer-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "namesurfer-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.namesurfer-dns.name",
+  "description": "ACME DNS-01 via FusionLayer NameSurfer."
+}

@@ -1,0 +1,10 @@
+{
+  "plugin.namesurfer-dns.name": "FusionLayer NameSurfer",
+  "plugin.namesurfer-dns.description": "通过 FusionLayer NameSurfer 完成 ACME DNS-01 验证。",
+  "plugin.namesurfer-dns.access.baseUrl": "基础 URL",
+  "plugin.namesurfer-dns.access.apiKey": "API 密钥",
+  "plugin.namesurfer-dns.access.apiSecret": "API 密钥",
+  "plugin.namesurfer-dns.config.view": "视图",
+  "plugin.namesurfer-dns.config.httpTimeout": "HTTP 超时",
+  "plugin.namesurfer-dns.config.insecureSkipVerify": "跳过校验 跳过 验证"
+}

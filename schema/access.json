@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "namesurfer-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "baseUrl",
+        "valueType": "text",
+        "labelKey": "plugin.namesurfer-dns.access.baseUrl",
+        "required": true,
+        "inputType": "url"
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.namesurfer-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "apiSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.namesurfer-dns.access.apiSecret",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

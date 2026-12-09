@@ -1,0 +1,10 @@
+{
+  "plugin.namesurfer-dns.name": "FusionLayer NameSurfer",
+  "plugin.namesurfer-dns.description": "ACME DNS-01 via FusionLayer NameSurfer.",
+  "plugin.namesurfer-dns.access.baseUrl": "The base URL of NameSurfer API (jsonrpc10) endpoint URL (e.g., https://foo.example.com:8443/API/NSService_10)",
+  "plugin.namesurfer-dns.access.apiKey": "API key name",
+  "plugin.namesurfer-dns.access.apiSecret": "API secret",
+  "plugin.namesurfer-dns.config.view": "DNS view name (optional, default: empty string)",
+  "plugin.namesurfer-dns.config.httpTimeout": "API request timeout in seconds",
+  "plugin.namesurfer-dns.config.insecureSkipVerify": "Whether to verify the API certificate"
+}
